@@ -9,8 +9,11 @@ This software uses libraries from the [FFmpeg project](https://ffmpeg.org/) unde
 https://drive.google.com/open?id=0B-OLaFifMbQDWk5SRE9DRldGWjA
 
 # Limitations 한계 限界
+* 0. TwArImg could not save media(s) or profile images. Feel free to try again, as no redundant download files that downloaded already will not occur.
+* 0. 일시적으로 미디어나 프사를 저장하지 못할 수도 있습니다. 여러번 시도하시더라도 이미 다운로드 받은 것에 대한 추가적인 다운로드는 이루어지지 않습니다.
+* 0. 一時にメディアやプロフィール写真をダウンロードできない場合は、もう一度トライおねがいします。成功にダウンロードされたファイルはもうダウンロードしないので安心してもよいです。
 * 1. After Download, twitter archive will not show videos. Videos in that case also been downloaded.
-* 1. 작업이 끝나고 해당 트위터 아카이브의 동영상이 표시되지 않음. 그러나 다운로드는 완료되어 있을 겁니다.
+* 1. 작업이 끝나고 해당 트위터 아카이브의 동영상이 표시되지 않을 것입니다. 그러나 다운로드는 완료되어 있을 겁니다.
 * 1. 作業が完了すると、ツイーターアーカイブの動画が表示されない。　その場合でもダウンロードは完了されているはずです。
 * 2. There might be corrupted mp4 files that no audio, no video, or neither. This is due to that video doesn't encoded with H264 and AAC. If you find that corrupted video file, please send me a ticket with corrupted mp4 file name.
 * 2. 동영상 파일 다운로드는 완료되었으나, 소리나 영상이 나오지 않을 수 있습니다. H264, AAC 이 두가지 코덱을 벗어난 영상파일은 아직 대응되어 있지 않으므로 찾으셨다면 깨진 파일 이름과 함께 제보 부탁드립니다.
