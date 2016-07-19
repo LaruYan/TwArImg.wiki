@@ -1,5 +1,5 @@
 # Latest Release 최신 배포판 最新ビルド 
-Version 0.8 (2016-07-19)
+Version 0.8 (2016-07-19) for Windows & .NET framework 4.0+
 
 Powered by [Newtonsoft Json.net](http://www.newtonsoft.com/json)
 
