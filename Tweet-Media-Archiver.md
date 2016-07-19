@@ -1,7 +1,7 @@
 # Latest Release 최신 배포판 最新ビルド 
 Version 0.8 (2016-07-19)
 
-Powered by [NEwtonsoft Json.net](http://www.newtonsoft.com/json)
+Powered by [Newtonsoft Json.net](http://www.newtonsoft.com/json)
 
 This software uses libraries from the [FFmpeg project](https://ffmpeg.org/) under the LGPLv2.1
 
