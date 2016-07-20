@@ -8,6 +8,9 @@ This software uses libraries from the [FFmpeg project](https://ffmpeg.org/) unde
 # Download 다운로드 ダウンロード
 https://drive.google.com/open?id=0B-OLaFifMbQDWk5SRE9DRldGWjA
 
+# Twitter Archive 트위터 아카이브 ツイーターアーカイブ
+https://twitter.com/settings/account#tweet_export
+
 # Limitations 한계 限界
 * 0. TwArImg could not save media(s) or profile images. Feel free to try again, as no redundant download files that downloaded already will not occur.
 * 0. 일시적으로 미디어나 프사를 저장하지 못할 수도 있습니다. 여러번 시도하시더라도 이미 다운로드 받은 것에 대한 추가적인 다운로드는 이루어지지 않습니다.
