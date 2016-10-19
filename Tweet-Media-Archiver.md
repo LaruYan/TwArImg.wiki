@@ -21,8 +21,8 @@ https://twitter.com/settings/account#tweet_export
 * 2. There might be corrupted mp4 files that no audio, no video, or neither. This is due to that video doesn't encoded with H264 and AAC. If you find that corrupted video file, please send me a ticket with corrupted mp4 file name.
 * 2. 동영상 파일 다운로드는 완료되었으나, 소리나 영상이 나오지 않을 수 있습니다. H264, AAC 이 두가지 코덱을 벗어난 영상파일은 아직 대응되어 있지 않으므로 찾으셨다면 깨진 파일 이름과 함께 제보 부탁드립니다.
 * 2. 動画のダウンロードは完了ですが、そのMP4ファイルに映像や音が入れていない場合がありあす。H264やAAC以外のコデックの動画はまた対応されていません。そのときはファイルの名前の情報を提供してまらえます。
-* 3. Cannot download some of media(s) which posted by a protected account. 
-* 3. 프로텍트 계정의 미디어를 가져오지 못합니다.
+* 3. Cannot download some video which posted by a protected account. 
+* 3. 프로텍트 계정의 영상을 가져오지 못합니다.
 * 3. 非公開アカウントのツイートの動画をダウンロードできません。
 
 #  ChangeLog 새로워진 점 変更事項
