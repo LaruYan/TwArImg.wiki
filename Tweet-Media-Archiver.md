@@ -27,11 +27,11 @@ https://twitter.com/settings/account#tweet_export
 
 #  ChangeLog 새로워진 점 変更事項
 ## 0.8b (2016-10-19)
-1. Fixed some videos could not be downloaded. 
-1. 일부 동영상을 다운로드하지 못하던 문제를 고쳤습니다.
-1. 一部動画のダウンロードができない現象を直りました。
+* 1. Fixed some videos could not be downloaded. 
+* 1. 일부 동영상을 다운로드하지 못하던 문제를 고쳤습니다.
+* 1. 一部動画のダウンロードができない現象を直りました。
 
 ## 0.8a (2016-08-03)
-1. Now you can exclude retweets from your download.　Please remember that you can not download if tweet(s) are become protected or deleted later.
-1. 다운로드에서 리트윗을 제외할 수 있습니다. 나중에 트윗이 프로텍트 되거나 삭제되는 경우 다운로드할 수 없음을 잊지 마세요.
-1. ダウンロードからリツイートを抜きにすることができます。後でツイートが非公開されるとか削除される場合、ダウンロードできないようになるかもしれません。
+* 1. Now you can exclude retweets from your download.　Please remember that you can not download if tweet(s) are become protected or deleted later.
+* 1. 다운로드에서 리트윗을 제외할 수 있습니다. 나중에 트윗이 프로텍트 되거나 삭제되는 경우 다운로드할 수 없음을 잊지 마세요.
+* 1. ダウンロードからリツイートを抜きにすることができます。後でツイートが非公開されるとか削除される場合、ダウンロードできないようになるかもしれません。
