@@ -5,6 +5,9 @@ Powered by [Newtonsoft Json.NET](http://www.newtonsoft.com/json)
 
 This software uses libraries from the [FFmpeg project](https://ffmpeg.org/) under the LGPLv2.1
 
+# License 라이센스 ライセンス
+LGPLv2.1 (its because TwArImg being use FFmpeg compiled with --non-gpl flag)
+
 # Download 다운로드 ダウンロード
 https://drive.google.com/open?id=0B-OLaFifMbQDZlh1LUZzNFRZc2M
 
