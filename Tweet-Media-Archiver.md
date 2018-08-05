@@ -3,6 +3,8 @@ Version 0.8b (2016-10-19) for Windows & .NET framework 4.0+
 
 Powered by [Newtonsoft Json.NET](http://www.newtonsoft.com/json)
 
+Packaging by [Costura.Fody](https://github.com/Fody/Costura)
+
 This software uses libraries from the [FFmpeg project](https://ffmpeg.org/) under the LGPLv2.1
 
 # License 라이센스 ライセンス
@@ -24,11 +26,19 @@ https://twitter.com/settings/account#tweet_export
 * 2. There might be corrupted mp4 files that no audio, no video, or neither. This is due to that video doesn't encoded with H264 and AAC. If you find that corrupted video file, please send me a ticket with corrupted mp4 file name.
 * 2. 동영상 파일 다운로드는 완료되었으나, 소리나 영상이 나오지 않을 수 있습니다. H264, AAC 이 두가지 코덱을 벗어난 영상파일은 아직 대응되어 있지 않으므로 찾으셨다면 깨진 파일 이름과 함께 제보 부탁드립니다.
 * 2. 動画のダウンロードは完了ですが、そのMP4ファイルに映像や音が入れていない場合がありあす。H264やAAC以外のコデックの動画はまた対応されていません。そのときはファイルの名前の情報を提供してまらえます。
-* 3. Cannot download some video which posted by a protected account. 
-* 3. 프로텍트 계정의 영상을 가져오지 못합니다.
-* 3. 非公開アカウントのツイートの動画をダウンロードできません。
+* 3. Cannot download some video which posted by a protected account that you don't follow. 
+* 3. 팔로우 중이 아닌 프로텍트 계정의 영상을 가져오지 못합니다.
+* 3. フォローしていない非公開アカウントのツイートの動画をダウンロードできません。
 
 #  ChangeLog 새로워진 점 変更事項
+## 0.9 (2018-08-05)
+* 1. You can download media from protected account you follow.
+* 1. 팔로잉 중인 프로텍트 계정의 미디어를 다운로드 할 수 있습니다.
+* 1. フォローしている非公開アカウントのメディアをダウンロードすることができます。
+* 2. Executable file become more handy due to integrating Newtonsoft.Json.dll into executable thanks to Costura.Fody.
+* 2. 실행파일에 Newtonsoft.Json.dll을 통합해 좀 더 가지고 다니기 편해졌습니다. (Thanks to Costura.Fody)
+* 2. 執行ファイルがNewtonsoft.Json.dllを吸収して携帯が楽になりました。(Thanks to Costura.Fody)
+
 ## 0.8b (2016-10-19)
 * 1. Fixed some videos could not be downloaded. 
 * 1. 일부 동영상을 다운로드하지 못하던 문제를 고쳤습니다.
