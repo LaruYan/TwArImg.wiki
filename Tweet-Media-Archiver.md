@@ -1,5 +1,7 @@
-# Latest Release 최신 배포판 最新ビルド 
-Version 0.8b (2016-10-19) for Windows & .NET framework 4.0+
+# Latest Release 최신 배포판 最新ビルド
+[Beta 0.9 (2018-08-05) for Windows & .NET framework 4.0+](https://github.com/LaruYan/TwArImg/releases/download/0.9/TwArImg0.9.7z)
+
+[Stable 0.8b (2016-10-19) for Windows & .NET framework 4.0+](https://drive.google.com/open?id=0B-OLaFifMbQDZlh1LUZzNFRZc2M)
 
 Powered by [Newtonsoft Json.NET](http://www.newtonsoft.com/json)
 
@@ -9,9 +11,6 @@ This software uses libraries from the [FFmpeg project](https://ffmpeg.org/) unde
 
 # License 라이센스 ライセンス
 LGPLv2.1 (its because TwArImg being use FFmpeg compiled with --non-gpl flag)
-
-# Download 다운로드 ダウンロード
-https://drive.google.com/open?id=0B-OLaFifMbQDZlh1LUZzNFRZc2M
 
 # Twitter Archive 트위터 아카이브 ツイーターアーカイブ
 https://twitter.com/settings/account#tweet_export
