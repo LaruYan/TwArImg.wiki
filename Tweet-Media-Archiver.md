@@ -7,6 +7,9 @@
 
 
 [Stable 0.8b (2016-10-19) for Windows & .NET framework 4.0+](https://drive.google.com/open?id=0B-OLaFifMbQDZlh1LUZzNFRZc2M)
+* Only Photos can be downloaded
+* 사진만 다운로드 가능합니다.
+* 写真だけダウンロードできます。
 
 Powered by [Newtonsoft Json.NET](http://www.newtonsoft.com/json)
 
