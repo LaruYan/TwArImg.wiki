@@ -1,5 +1,8 @@
 # Latest Release 최신 배포판 最新ビルド
-[Beta 0.9 (2018-08-05) for Windows & .NET framework 4.0+](https://github.com/LaruYan/TwArImg/releases/download/0.9/TwArImg0.9.7z)
+~~Beta 0.9 (2018-08-05) for Windows & .NET framework 4.0+~~
+Due to Twitter's new video page design, TwArImg cannot download videos. Do not use this version.
+트위터의 영상 페이지 변경으로 인해 영상 다운로드가 되지 않습니다. 이 버전을 사용하지 마세요.
+ツイーターの動画のページデザイン変更で動画のダウンロードができなくなりました。このバージョンは使えません。
 
 [Stable 0.8b (2016-10-19) for Windows & .NET framework 4.0+](https://drive.google.com/open?id=0B-OLaFifMbQDZlh1LUZzNFRZc2M)
 
