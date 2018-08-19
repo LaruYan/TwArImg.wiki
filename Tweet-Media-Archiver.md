@@ -1,8 +1,13 @@
 # Latest Release 최신 배포판 最新ビルド
 ~~Beta 0.9 (2018-08-05) for Windows & .NET framework 4.0+~~
-Due to Twitter's new video page design, TwArImg cannot download videos. Do not use this version.
-트위터의 영상 페이지 변경으로 인해 영상 다운로드가 되지 않습니다. 이 버전을 사용하지 마세요.
-ツイーターの動画のページデザイン変更で動画のダウンロードができなくなりました。このバージョンは使えません。
+
+Due to Twitter's new video page design, TwArImg cannot download videos. **Do not use this version.**
+
+트위터의 영상 페이지 변경으로 인해 영상 다운로드가 되지 않습니다. **이 버전을 사용하지 마세요.**
+
+ツイーターの動画のページデザイン変更で動画のダウンロードができなくなりました。**このバージョンは使えません。**
+
+
 
 [Stable 0.8b (2016-10-19) for Windows & .NET framework 4.0+](https://drive.google.com/open?id=0B-OLaFifMbQDZlh1LUZzNFRZc2M)
 
@@ -25,12 +30,16 @@ https://twitter.com/settings/account#tweet_export
 * 1. After Download, twitter archive will not show videos. Videos in that case also been downloaded.
 * 1. 작업이 끝나고 해당 트위터 아카이브의 동영상이 표시되지 않을 것입니다. 그러나 다운로드는 완료되어 있을 겁니다.
 * 1. 作業が完了すると、ツイーターアーカイブの動画が表示されない。　その場合でもダウンロードは完了されているはずです。
-* 2. There might be corrupted mp4 files that no audio, no video, or neither. This is due to that video doesn't encoded with H264 and AAC. If you find that corrupted video file, please send me a ticket with corrupted mp4 file name.
-* 2. 동영상 파일 다운로드는 완료되었으나, 소리나 영상이 나오지 않을 수 있습니다. H264, AAC 이 두가지 코덱을 벗어난 영상파일은 아직 대응되어 있지 않으므로 찾으셨다면 깨진 파일 이름과 함께 제보 부탁드립니다.
-* 2. 動画のダウンロードは完了ですが、そのMP4ファイルに映像や音が入れていない場合がありあす。H264やAAC以外のコデックの動画はまた対応されていません。そのときはファイルの名前の情報を提供してまらえます。
-* 3. Cannot download some video which posted by a protected account that you don't follow. 
-* 3. 팔로우 중이 아닌 프로텍트 계정의 영상을 가져오지 못합니다.
-* 3. フォローしていない非公開アカウントのツイートの動画をダウンロードできません。
+~~* 2. There might be corrupted mp4 files that no audio, no video, or neither. This is due to that video doesn't encoded with H264 and AAC. If you find that corrupted video file, please send me a ticket with corrupted mp4 file name.~~
+~~* 2. 동영상 파일 다운로드는 완료되었으나, 소리나 영상이 나오지 않을 수 있습니다. H264, AAC 이 두가지 코덱을 벗어난 영상파일은 아직 대응되어 있지 않으므로 찾으셨다면 깨진 파일 이름과 함께 제보 부탁드립니다.~~
+~~* 2. 動画のダウンロードは完了ですが、そのMP4ファイルに映像や音が入れていない場合がありあす。H264やAAC以外のコデックの動画はまた対応されていません。そのときはファイルの名前の情報を提供してまらえます。~~
+~~* 3. Cannot download some video which posted by a protected account that you don't follow.~~ 
+~~* 3. 팔로우 중이 아닌 프로텍트 계정의 영상을 가져오지 못합니다.~~
+~~* 3. フォローしていない非公開アカウントのツイートの動画をダウンロードできません。~~
+* 4. Due to Twitter's new video page design, TwArImg cannot download videos. You can download only photos.
+* 4. 트위터의 영상 페이지 변경으로 인해 영상 다운로드가 되지 않습니다. 사진만 다운로드 됩니다.
+* 4. ツイーターの動画のページデザイン変更で動画のダウンロードができなくなりました。写真のみダウンロードできます。
+
 
 #  ChangeLog 새로워진 점 変更事項
 ## 0.9 (2018-08-05)
